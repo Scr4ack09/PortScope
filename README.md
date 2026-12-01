@@ -5,30 +5,50 @@
 
 # PortScope
 
-Escáner TCP sencillo escrito en Python. Comprueba puertos del 1 al 1024 y guarda los que encuentra abiertos en `scan_results.txt`.
+A simple Python TCP port scanner. It checks ports 1 to 1024 and saves open ports to `scan_results.txt`.
 
-## Uso
+## Usage
 
-En `PortScope.py`, reemplaza `IP_DEL_OBJETIVO` por la IP o el nombre del equipo que tengas autorización para comprobar:
+In `PortScope.py`, replace `IP_DEL_OBJETIVO` with the IP address or hostname you are authorized to check:
 
 ```python
 TARGET = "IP_DEL_OBJETIVO"
 ```
 
-Ejecuta el programa con Python 3:
+Run the program with Python 3:
 
 ```bash
 python PortScope.py
 ```
 
-## Configuración
+## Configuration
 
-Puedes cambiar el rango de puertos, el archivo de resultados y el tiempo de espera en `PortScope.py`.
+You can change the port range, results file, and timeout in `PortScope.py`.
 
-## Permiso
+## Permission
 
-Úsalo solo en tus propios equipos o con autorización para hacer la comprobación.
+Use this tool only on your own devices or on systems you are authorized to check.
+
+## Русский
+
+PortScope — простой сканер TCP-портов на Python. Он проверяет порты с 1 по 1024 и сохраняет открытые порты в файл `scan_results.txt`.
+
+### Использование
+
+В файле `PortScope.py` замените `IP_DEL_OBJETIVO` на IP-адрес или имя узла, который вы имеете право проверять:
+
+```python
+TARGET = "IP_DEL_OBJETIVO"
+```
+
+Запустите программу с помощью Python 3:
+
+```bash
+python PortScope.py
+```
+
+Используйте программу только на своих устройствах или с разрешения владельца системы.
 
 ---
 
-<p align="center"><strong>USA BAJO TU PROPIA RESPONSABILIDAD</strong></p>
+<p align="center"><strong>USE AT YOUR OWN RISK</strong></p>
